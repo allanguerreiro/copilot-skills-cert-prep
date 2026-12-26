@@ -1,6 +1,6 @@
 # Question banks
 
-`study.md` and `reserved.md`, 60 questions each, split as in [../exams/GH-300.md](../exams/GH-300.md). None written yet.
+`study.md` and `reserved.md`, 60 questions each, split as in [../exams/GH-300.md](../exams/GH-300.md). Written by AI from the cited pages; not yet reviewed by a person. Product behaviour changes, so recheck a source when an answer looks wrong.
 
 ```md
 ### GH300-S-001
@@ -14,7 +14,7 @@ C. ...
 D. ...
 Answer: B
 Why: <why the answer holds and each other option fails>
-Source: <official URL>, section "<heading>"
+Source: <official URL>, section "<heading>" (omitted when the fact precedes the first heading)
 Checked: <YYYY-MM-DD>
 Status: ai-checked
 ```

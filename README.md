@@ -9,7 +9,7 @@ Preparação para a certificação GitHub Copilot (GH-300) conversando com o ass
 1. Clone este repositório e abra a pasta no VS Code.
 2. No chat: `Leia o AGENTS.md e faça meu setup`.
 
-**Situação:** versão 0.1, ainda não testada e **sem banco de questões**. Por enquanto dá para planejar, estudar e registrar a avaliação prática da Microsoft, sem indicar se você está pronto. Veja [SPEC.md](SPEC.md).
+**Situação:** versão 0.1, ainda não testada. Banco de 120 questões originais com fonte, escritas por IA e **ainda não revisadas por uma pessoa**. Veja [SPEC.md](SPEC.md).
 
 ## English
 
@@ -18,4 +18,4 @@ Prepare for the GitHub Copilot certification (GH-300) by chatting with your edit
 1. Clone this repository and open the folder in VS Code.
 2. In the chat: `Read AGENTS.md and run my setup`.
 
-**Status:** version 0.1, not yet tested and with **no question bank**. For now you can plan, study and record the Microsoft practice assessment, with no readiness. See [SPEC.md](SPEC.md) (Portuguese).
+**Status:** version 0.1, not yet tested. 120 original questions with sources, written by AI and **not yet reviewed by a person**. See [SPEC.md](SPEC.md) (Portuguese).

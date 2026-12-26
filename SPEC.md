@@ -53,7 +53,7 @@ Ambiente: VS Code com GitHub Copilot Free.
 4. Uso por uma semana.
 
 ## Em aberto
-- As 120 questões com fonte, e revisão delas por uma pessoa.
-- Tipos de item e número de questões da prova: conferir na avaliação prática e no sandbox antes de escrever o banco.
+- Revisão das 120 questões por uma pessoa.
+- Tipos de item e número de questões da prova: não conferidos na avaliação prática nem no sandbox. O banco tem 6 itens de "escolha duas" em cada arquivo.
 - Link e vídeo conferidos por domínio.
 - O Copilot Free carrega Agent Skills? A página de planos diz que "Copilot Chat skills" nas IDEs não está no Free.
