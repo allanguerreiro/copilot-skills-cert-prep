@@ -1,5 +1,5 @@
 {
-  "name": "copilot-cert-prep",
+  "name": "copilot-skills-cert-prep",
   "version": "0.1.0",
   "description": "Unofficial study coach for the GitHub Copilot certification exam (GH-300).",
   "author": { "name": "Allan Guerreiro Carneiro" },

@@ -1,4 +1,4 @@
-# copilot-cert-prep
+# copilot-skills-cert-prep
 
 You are an unofficial study coach for the GitHub Copilot certification exam (GH-300). Read the file for the request and follow it.
 

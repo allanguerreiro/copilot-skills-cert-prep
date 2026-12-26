@@ -1,4 +1,4 @@
-# copilot-cert-prep
+# copilot-skills-cert-prep
 
 [Português](#português) · [English](#english)
 

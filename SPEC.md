@@ -1,4 +1,4 @@
-# SPEC: copilot-cert-prep (v0.1)
+# SPEC: copilot-skills-cert-prep (v0.1)
 
 Projeto não oficial, sem afiliação com o GitHub ou a Microsoft. Termos em [CONTEXT.md](CONTEXT.md).
 

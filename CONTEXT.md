@@ -1,4 +1,4 @@
-# Copilot Cert Prep
+# Copilot Skills Cert Prep
 
 Preparing someone to pass the GitHub Copilot certification exam, in short daily study.
 
